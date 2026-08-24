@@ -1,0 +1,11 @@
+﻿variable,compared_rows,matching_rows,mismatches
+H1a,224,224,0
+H1b,224,224,0
+H1c,224,224,0
+H1d_binary,224,224,0
+H1e_partial,224,224,0
+H2a,224,224,0
+H2b,224,224,0
+H2c,224,224,0
+H2_syndrome,224,224,0
+H1_partial_syndrome,224,224,0

@@ -1,0 +1,36 @@
+﻿id,scientific_name,common_name,iucn_current,female_maturity,annual_output,female_offspring,maximum_lifespan,juvenile_survival,adult_survival,fishing_mortality,lambda_no_fishing,no_fishing_classification,lambda_adult_fishing,fishing_classification,published_lambda
+EL007,Alopias superciliosus,Bigeye Thresher,VU,12.0,2.0,1.0,35.0,0.8607,0.7,,0.9622275758355832,Declining,,Not estimated,1.05
+EL005,Alopias vulpinus,Common Thresher,VU,4.0,6.0,3.0,38.0,0.827,0.7,,1.2588277945742155,Growing,,Not estimated,1.0
+EL028,Carcharhinus acronotus,Blacknose Shark,EN,4.5,3.0,1.5,20.0,0.7788,0.88,0.37,1.1193527723076055,Growing,1.012201101754256,Growing,1.05
+EL029,Carcharhinus albimarginatus,Silvertip Shark,VU,14.0,5.0,2.5,18.0,0.8521,0.9,0.3,1.005098508023984,Growing,0.9776893054300428,Declining,1.0
+EL018,Carcharhinus amblyrhynchos,Grey Reef Shark,EN,10.0,2.0,1.0,25.0,0.7866,0.85,0.63,0.9636717662769414,Declining,0.8604299288389614,Declining,1.0
+EL030,Carcharhinus amboinensis,Pigeye Shark,VU,13.0,5.0,2.5,30.0,0.7711,0.9,0.11,0.9839884435605712,Declining,0.9546155179329852,Declining,1.05
+EL026,Carcharhinus brachyurus,Bronze Whaler,NT,18.0,7.5,3.75,31.0,0.9139,0.92,,1.0817060688597269,Growing,,Not estimated,1.03
+EL027,Carcharhinus brevipinna,Spinner Shark,VU,7.0,5.5,2.75,31.0,0.8607,0.88,,1.1806764196535198,Growing,,Not estimated,1.06
+EL023,Carcharhinus falciformis,Silky Shark,VU,10.0,6.0,3.0,25.0,0.8607,0.9,0.4,1.1160729535043075,Growing,1.0429145262024677,Growing,1.05
+EL024,Carcharhinus galapagensis,Galapagos Shark,LC,8.0,2.97,1.485,24.0,0.8694,0.9,,1.107650753613208,Growing,,Not estimated,1.06
+EL016,Carcharhinus leucas,Bull Shark,VU,18.0,5.0,2.5,32.0,0.827,0.92,,0.9872986339444219,Declining,,Not estimated,1.07
+EL020,Carcharhinus limbatus,Blacktip Shark,VU,6.5,2.5,1.25,24.0,0.827,0.85,0.4,1.0624773997707653,Growing,0.972305156943075,Declining,1.12
+EL017,Carcharhinus longimanus,Oceanic Whitetip,CR,7.0,5.0,2.5,25.0,0.8607,0.9,,1.1773231665258566,Growing,,Not estimated,1.1
+EL019,Carcharhinus melanopterus,Blacktip Reef Shark,VU,9.0,4.0,2.0,25.0,0.644,0.8,0.6,0.8906370795358498,Declining,0.7831003428830049,Declining,1.12
+EL022,Carcharhinus obscurus,Dusky Shark,EN,18.0,3.3000000000000003,1.6500000000000001,42.0,0.9231,0.93,,1.06055328738139,Growing,,Not estimated,1.05
+EL025,Carcharhinus perezi,Caribbean Reef Shark,EN,16.0,3.0,1.5,57.0,0.8607,0.88,0.35,1.0050493365852382,Growing,0.9467391968501562,Declining,1.05
+EL021,Carcharhinus plumbeus,Sandbar Shark,EN,8.0,2.64,1.32,34.0,0.8521,0.95,,1.108463900056526,Growing,,Not estimated,1.07
+EL031,Carcharhinus porosus,Smalltail Shark,CR,6.0,3.0,1.5,12.0,0.7558,0.76,0.2,0.999370877622284,Approximately stable,0.9607556969818665,Declining,1.08
+EL032,Carcharhinus signatus,Night Shark,VU,10.0,12.0,6.0,25.0,0.8437,0.89,0.48,1.1520288557481582,Growing,1.0763097963694859,Growing,1.92
+EL033,Carcharhinus tilstoni,Australian Blacktip,LC,6.0,4.0,2.0,12.0,0.6505,0.53,0.02,0.8695629255044919,Declining,0.866816304312845,Declining,1.0
+EL010,Carcharias taurus,Sand Tiger Shark,CR,6.0,1.0,0.5,40.0,0.8521,0.89,,1.0403289540899707,Growing,,Not estimated,1.04
+EL008,Cetorhinus maximus,Basking Shark,EN,16.0,3.0,1.5,50.0,0.9512,0.95,0.0,1.0986323571858037,Growing,1.0986323571858037,Growing,1.01
+EL014,Galeocerdo cuvier,Tiger Shark,NT,9.0,22.5,11.25,30.0,0.7866,0.9,0.35,1.1836700673680949,Growing,1.116251888641336,Growing,1.24
+EL043,Hemipristis elongata,Snaggletooth Shark,VU,3.0,4.0,2.0,15.0,0.7558,0.75,,1.2221683045676839,Growing,,Not estimated,
+EL001,Isurus oxyrinchus,Shortfin Mako,EN,19.0,5.94,2.97,32.0,0.7788,0.95,1.2,0.9501242683059146,Declining,0.8499727192530127,Declining,0.9
+EL004,Lamna ditropis,Salmon Shark,LC,6.0,2.5,1.25,30.0,0.9139,0.86,,1.1595089972437191,Growing,,Not estimated,1.05
+EL003,Lamna nasus,Porbeagle,VU,13.0,5.0,2.5,65.0,0.8958,0.9,0.08,1.0915256217996618,Growing,1.0722522271451733,Growing,1.04
+EL041,Loxodon macrorhinus,Sliteye Shark,LC,1.0,2.0,1.0,9.0,0.5886,0.52,,1.0695099195160211,Growing,,Not estimated,1.07
+EL036,Negaprion acutidens,Sicklefin Lemon Shark,VU,14.0,4.5,2.25,30.0,0.8869,0.9,,1.0645560160825678,Growing,,Not estimated,0.98
+EL035,Negaprion brevirostris,Lemon Shark,VU,7.0,12.0,6.0,25.0,0.8607,0.92,,1.284080498862005,Growing,,Not estimated,1.0
+EL011,Odontaspis ferox,Smalltooth Sand Tiger,VU,7.0,1.0,0.5,40.0,0.9231,0.8,,1.0308364680416948,Growing,,Not estimated,1.0
+EL015,Prionace glauca,Blue Shark,NT,5.5,30.0,15.0,20.0,0.8106,0.85,,1.4043734462435555,Growing,,Not estimated,1.23
+EL038,Rhizoprionodon acutus,Milk Shark,LC,2.0,1.5,0.75,8.0,0.5434,0.76,0.65,0.9537914784416185,Declining,0.7682791875213688,Declining,1.12
+EL044,Sphyrna mokarran,Great Hammerhead,CR,15.0,21.0,10.5,44.0,0.7788,0.88,,1.0322072211370847,Growing,,Not estimated,1.02
+EL037,Triaenodon obesus,Whitetip Reef Shark,VU,8.0,1.5,0.75,25.0,0.8437,0.94,,1.051640911863752,Growing,,Not estimated,1.057

@@ -1,0 +1,10 @@
+ELASMOBRANCH STATISTICAL ANALYSIS - VALIDATED
+================================================
+Input workbook: Elasmobranch_Population_Dynamics_Analysis(2).xlsx
+Output directory: python_analysis_outputs
+Species: 236; families: 45; orders: 12
+Threatened: 112/236 (47.5%); excluding DD: 112/224 (50.0%)
+H1c maximum length >200 cm: OR 7.78 (95% CI 3.97-15.26), p <0.0001
+H2c primary piscivore: OR 1.66 (95% CI 0.98-2.82), p = 0.061
+Leslie matrices: 35; paired scenarios: 16; mean lambda 1.028 -> 0.960
+Report reconciliation checks passed: 103/103

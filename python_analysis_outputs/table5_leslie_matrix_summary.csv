@@ -1,0 +1,9 @@
+﻿metric,result
+Species with complete matrix inputs,35
+No-fishing classifications,26 growing; 8 declining; 1 approximately stable
+"Mean lambda, all no-fishing matrices",1.078
+Species with adult fishing mortality estimate,16
+"Paired mean lambda, no fishing -> adult F",1.028 -> 0.960
+Mean paired change,-0.068 (-6.7%)
+Species crossing from growth to decline,3
+Published-lambda comparison,n = 34; Spearman rho = 0.21; p = 0.235; median absolute difference = 0.066

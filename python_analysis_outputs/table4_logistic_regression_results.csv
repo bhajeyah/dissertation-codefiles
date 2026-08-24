@@ -1,0 +1,13 @@
+﻿test,predictor,n,OR_95CI,p,inference
+H1a,Female maturity >15 years,58,1.84 (0.34-10.06),0.482,Not supported
+H1b,Litter size <2,74; 0 exposed,-,-,Not estimable: zero exposed species
+H1c,Maximum length >200 cm,221,7.78 (3.97-15.26),<0.0001,Supported
+H1d,"Generation time, per population SD, adjusted for size",57,1.39 (0.56-3.40),0.475,Not supported
+H1d size,"Log maximum length, per population SD",57,2.63 (1.03-6.69),0.043,Positive size effect
+H1e,Partial slow-trait count,54,3.00 (1.25-7.18),0.014,Positive; specified four-trait H1e not supported
+H2a,Trophic level >4.0,224,1.58 (0.89-2.79),0.115,Not supported
+H2b,Diet breadth <=3,224,1.52 (0.73-3.19),0.266,Not supported
+H2c,Primary piscivore,224,1.66 (0.98-2.82),0.061,Not supported
+H2d,Quantified niche breadth,-,-,-,Not testable
+H2e,High trophic level x specialist interaction,224; 8 joint,0.15 (0.03-0.89),0.037,Opposite to joint prediction
+H3,Partial H1 x H2 syndrome interaction,54; 3 H2 cases,-,-,Not fitted: sparse cells
