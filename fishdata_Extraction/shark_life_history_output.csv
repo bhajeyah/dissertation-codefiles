@@ -1,0 +1,3 @@
+Genus species,Age Mat F (yr),Age Mat M (yr),Litter Size,Repro Freq (yr),Max TL (cm),Max Wt (kg),Max Lifespan,Gen Time (yr),IUCN Category,Population Trend,IUCN Generation Length,Sources
+Isurus oxyrinchus,,,,,445.0,505.8,,,,,,"{'Max TL (cm)': 'https://www.fishbase.se/summary/Isurus-oxyrinchus.html', 'Max Wt (kg)': 'https://www.fishbase.se/summary/Isurus-oxyrinchus.html', 'GBIF': 'https://www.gbif.org/species/5216248'}"
+Isurus paucus,,,,,427.0,,,,,,,"{'Max TL (cm)': 'https://www.fishbase.se/summary/Isurus-paucus.html', 'GBIF': 'https://www.gbif.org/species/5216258'}"

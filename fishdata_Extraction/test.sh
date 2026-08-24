@@ -1,0 +1,1 @@
+curl -s -H "Authorization: Token Y6GtyJFQ4p1BLv2BPHNevJyDdrrDRBWRHqDa" "https://api.iucnredlist.org/api/v4/taxa/scientific_name?genus_name=Isurus&species_name=oxyrinchus" | python3 -m json.tool | head -40
